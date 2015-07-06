@@ -1,9 +1,7 @@
 
 1. Rename `/usr/local/src/unixodbc-2.3.2` to `/usr/local/src/unixodbc`.
 
-2. Move to src directory: `cd /usr/local/src/unixodbc`
-
-3. Configure and install unixODBC. Set the destination directory as the `--prefix` flag:
+2. Configure and install unixODBC. Set the destination directory as the `--prefix` flag:
 
 ```
 $ sudo ./configure --prefix=/usr/local/unixodbc
