@@ -21,8 +21,12 @@ Download everything to the "raw source" directory you created in the previous st
 
 
 **5. LibJPEG**
+* [IJG](http://www.ijg.org/) => [Tarball Link](http://www.ijg.org/files/jpegsrc.v9a.tar.gz)
+* File name should resemble `jpegsrc.v9a.tar.gz`
 
 **6. LibPNG**
+* [Homepage](http://www.libpng.org/pub/png/libpng.html) => Source Code => [Tarball](http://download.sourceforge.net/libpng/libpng-1.6.17.tar.gz)
+* File name should resemble `libpng-1.6.17.tar.gz`
 
 **7. LibMCrypt**
 
