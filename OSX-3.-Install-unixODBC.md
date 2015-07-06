@@ -16,21 +16,15 @@ $ sudo make install
 * Verify that the two `.ini` files are located in `/usr/local/unixodbc/etc`
 
 ```
-$ tsql -C
-Compile-time settings (established with the "configure" script)
-                            Version: freetds v0.95.13
-             freetds.conf directory: /usr/local/freetds/etc
-     MS db-lib source compatibility: yes
-        Sybase binary compatibility: no
-                      Thread safety: yes
-                      iconv library: yes
-                        TDS version: 7.2
-                              iODBC: no
-                           unixodbc: yes
-              SSPI "trusted" logins: no
-                           Kerberos: no
-                            OpenSSL: yes
-                             GnuTLS: no
+$ odbcinst -j
+unixODBC 2.3.2
+DRIVERS............: /usr/local/unixodbc/etc/odbcinst.ini
+SYSTEM DATA SOURCES: /usr/local/unixodbc/etc/odbc.ini
+FILE DATA SOURCES..: /usr/local/unixodbc/etc/ODBCDataSources
+USER DATA SOURCES..: /Users/Home/.odbc.ini
+SQLULEN Size.......: 8
+SQLLEN Size........: 8
+SQLSETPOSIROW Size.: 8
 ```
 
 
