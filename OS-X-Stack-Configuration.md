@@ -1,6 +1,6 @@
 ### Outline
 
-1. Preflight
+1. [Preflight](https://github.com/radsectors/sqlshim/wiki/OSX-1.-Preflight)
 
 2. Downloads
 
