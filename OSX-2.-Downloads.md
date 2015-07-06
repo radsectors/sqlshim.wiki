@@ -1,4 +1,8 @@
+
 Download everything to the "raw source" directory you created in the [previous step](https://github.com/radsectors/sqlshim/wiki/OSX-1.-Preflight): `/Users/$LOGNAME/Downloads/sqlshim-src`
+
+After downloading everything below, untar and [copy](#Copy) all of the untarred source directories to `/usr/local/src`.
+
 
 **1. unixODBC**
 * [unixodbc.org](http://www.unixodbc.org/) => Download (in sidebar menu) => Download (in main column)
@@ -29,5 +33,12 @@ Download everything to the "raw source" directory you created in the [previous s
 * File name should resemble `libpng-1.6.17.tar.gz`
 
 **7. LibMCrypt**
+* [Downloads](http://sourceforge.net/projects/mcrypt/files/Libmcrypt/) => [Version](http://sourceforge.net/projects/mcrypt/files/Libmcrypt/2.5.8/) => [Tarball](http://sourceforge.net/projects/mcrypt/files/Libmcrypt/2.5.8/libmcrypt-2.5.8.tar.gz/download)
+* File name should resemble `libmcrypt-2.5.8.tar.gz`
 
 **8. FreeType**
+* [Homepage](http://www.freetype.org/) => [Downloads](http://www.freetype.org/download.html) => [Releases](http://download.savannah.gnu.org/releases/freetype/)
+* File name should resemble `freetype-2.5.8.tar.gz`
+
+###Copy
+Copy all of the untarred source folders to `/usr/local/src`. Leave the version numbers in the folder names.
