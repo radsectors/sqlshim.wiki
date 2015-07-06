@@ -49,7 +49,7 @@ FreeTDS = Installed
 ```
 
 
-### Verify
+### Verify ODBC
 
 **4. Confirm the ODBC config worked correctly:**
 
@@ -62,5 +62,19 @@ $ odbcinst -q -s
 $ odbcinst -q -d
 [FreeTDS]
 [ODBC Drivers]
+```
+
+
+### Verify Connection
+
+**5. You should now be able to connect to your database from the command line:**
+
+```
+$ tsql -S 'your.server.host.net:1433' -U 'username@host' -P 'password123' -D 'DatabaseName'
+locale is "en_US.UTF-8"
+locale charset is "UTF-8"
+using default charset "UTF-8"
+Setting DatabaseName as default database in login packet
+1>
 ```
 
