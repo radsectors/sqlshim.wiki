@@ -47,3 +47,20 @@ FileUsage = 1
 [ODBC Drivers]
 FreeTDS = Installed
 ```
+
+
+### Verify
+
+**4. Confirm the ODBC config worked correctly:**
+
+```
+$ odbcinst -q -s
+[your_custom_unixodbc_dsn]
+```
+
+```
+$ odbcinst -q -d
+[FreeTDS]
+[ODBC Drivers]
+```
+
