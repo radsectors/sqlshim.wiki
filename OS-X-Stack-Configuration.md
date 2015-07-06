@@ -2,7 +2,7 @@
 
 1. [Preflight](https://github.com/radsectors/sqlshim/wiki/OSX-1.-Preflight)
 
-2. Downloads
+2. [Downloads](https://github.com/radsectors/sqlshim/wiki/OSX-2.-Downloads)
 
 3. Install unixODBC
 
