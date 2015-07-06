@@ -1,0 +1,29 @@
+Download everything to the "raw source" directory you created in the previous step: `/Users/$LOGNAME/Downloads/sqlshim-src`
+
+**1. unixODBC**
+* [unixodbc.org](http://www.unixodbc.org/) => Download (in sidebar menu) => Download (in main column)
+* File name should resemble `unixODBC-2.3.2.tar.gz`
+
+
+**2. FreeTDS**
+* [freetds.org](http://www.freetds.org/) => Stable Release
+* File name should resemble `freetds-patched.tar.gz`
+
+
+**3. PHP**
+* [PHP.net Downloads](http://php.net/downloads.php) => Current Stable `tar.gz` Version
+* File name should resemble `php-5.6.10.tar.gz`
+
+
+**4. Autoconf**
+* [Autoconf](http://www.gnu.org/software/autoconf/autoconf.html) => [FTP Downloads](ftp://ftp.gnu.org/gnu/autoconf/)
+* File name should resemble `autoconf-2.69.tar.gz`
+
+
+**5. LibJPEG**
+
+**6. LibPNG**
+
+**7. LibMCrypt**
+
+**8. FreeType**
