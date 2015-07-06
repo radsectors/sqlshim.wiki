@@ -1,4 +1,4 @@
-Download everything to the "raw source" directory you created in the previous step: `/Users/$LOGNAME/Downloads/sqlshim-src`
+Download everything to the "raw source" directory you created in the [previous step](https://github.com/radsectors/sqlshim/wiki/OSX-1.-Preflight): `/Users/$LOGNAME/Downloads/sqlshim-src`
 
 **1. unixODBC**
 * [unixodbc.org](http://www.unixodbc.org/) => Download (in sidebar menu) => Download (in main column)
