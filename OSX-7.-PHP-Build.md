@@ -57,6 +57,9 @@ $ sudo ./configure --prefix=/usr/local/php-5.6.10 --with-config-file-path=/usr/l
 
 $ sudo make
 
+// testing is optional; takes 10+ minutes
+$ make test
+
 $ sudo make install
 
 $ sudo ln -s /usr/local/php-5.6.10 /usr/local/php
@@ -64,4 +67,34 @@ $ sudo ln -s /usr/local/php-5.6.10 /usr/local/php
 
 
 ### Post-Build
+
+*Attribution:* These are the same post-build steps covered in Patrick Bougie's [guide](http://mac-dev-env.patrickbougie.com/php/). Following his guide should produce the same results.
+
+First, add the PHP binary directory to your `$PATH`: `/usr/local/php/bin` and run `which php` to ensure your build is overriding the preinstalled PHP version.
+
+The PHP build doesn't automatically create a `php.ini` config, but it does provide a template named `php.ini-development` in the root directory of the PHP source at `/sr/local/src/php-5.6.10/php.ini-development`. Copy this file and rename it `php.ini`:
+
+```
+cp php.ini-development /usr/local/php/etc/php.ini
+```
+
+Next, set the location of the config file for PECL and PEAR:
+
+```
+/usr/local/php/bin/pecl config-set php_ini /usr/local/php/etc/php.ini
+/usr/local/php/bin/pear config-set php_ini /usr/local/php/etc/php.ini
+```
+
+Depending on your Apache setup, there may be an extra step needed for your `httpd.conf` file. Consult Bougie's guide if needed.
+
+
+
+
+
+
+
+
+
+
+
 
