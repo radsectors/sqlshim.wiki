@@ -4,11 +4,15 @@
 
 2. [Downloads](https://github.com/radsectors/sqlshim/wiki/OSX-2.-Downloads)
 
-3. Install unixODBC
+3. [Install unixODBC](https://github.com/radsectors/sqlshim/wiki/OSX-3.-Install-unixODBC)
 
-4. Install FreeTDS
+4. [Install FreeTDS](https://github.com/radsectors/sqlshim/wiki/OSX-4.-Install-FreeTDS)
 
-5. 
+5. [Configure Drivers](https://github.com/radsectors/sqlshim/wiki/OSX-5.-Configure-Drivers)
+
+6. [Install Dependencies](https://github.com/radsectors/sqlshim/wiki/OSX-6.-Dependencies)
+
+7. [PHP Build](https://github.com/radsectors/sqlshim/wiki/OSX-7.-PHP-Build)
 
 
 ### CLI Utility Reference
