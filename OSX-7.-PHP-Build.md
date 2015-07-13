@@ -44,6 +44,7 @@ And the additional options we'll set; your mileage may vary:
 * `--with-xmlrpc`
 * `--with-xsl`
 * `--with-zlib`
+* `--enable-soap`
 
 
 ### Build Steps
@@ -53,7 +54,7 @@ And now executing the actual build:
 ```
 $ cd /usr/local/src/php-5.6.10
 
-$ sudo ./configure --prefix=/usr/local/php-5.6.10 --with-config-file-path=/usr/local/php-5.6.10/etc --enable-bcmath --enable-mbstring --enable-sockets --enable-zip --with-apxs2 --with-bz2 --with-curl --with-freetype-dir=/usr/local/freetype --with-gd --with-imap-ssl --with-jpeg-dir=/usr/local/libjpeg --with-mcrypt=/usr/local/libmcrypt --with-mysql --with-mysqli --with-pear --with-pdo-mysql --with-png-dir=/usr/local/libpng --with-openssl --with-xmlrpc --with-xsl --with-zlib --with-unixODBC=/usr/local/unixodbc --with-mssql=/usr/local/freetds --with-pdo-dblib=/usr/local/freetds --with-pdo-odbc=unixODBC,/usr/local/unixodbc
+$ sudo ./configure --prefix=/usr/local/php-5.6.10 --with-config-file-path=/usr/local/php-5.6.10/etc --enable-bcmath --enable-mbstring --enable-sockets --enable-zip --with-apxs2 --with-bz2 --with-curl --with-freetype-dir=/usr/local/freetype --with-gd --with-imap-ssl --with-jpeg-dir=/usr/local/libjpeg --with-mcrypt=/usr/local/libmcrypt --with-mysql --with-mysqli --with-pear --with-pdo-mysql --with-png-dir=/usr/local/libpng --with-openssl --with-xmlrpc --with-xsl --with-zlib --with-unixODBC=/usr/local/unixodbc --with-mssql=/usr/local/freetds --with-pdo-dblib=/usr/local/freetds --with-pdo-odbc=unixODBC,/usr/local/unixodbc --enable-soap
 
 $ sudo make
 
