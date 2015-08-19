@@ -1,4 +1,4 @@
-**Note:** OS X instructions are incomplete, but can be found [here](https://github.com/radsectors/sqlshim/wiki/OS-X-Stack-Configuration).
+**Note:** Notes from [@preflight](https://github.com/preflight)'s OS X setup adventures can be found [here](https://github.com/radsectors/sqlshim/wiki/OS-X-Stack-Configuration).
 
 ### Install FreeTDS
 Aptitude: ```apt-get isntall freetds-common```<br>
