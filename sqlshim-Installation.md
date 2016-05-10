@@ -1,0 +1,15 @@
+## Composer
+-1. See [getcomposer.org](https://getcomposer.org/doc/00-intro.md) if you are unfamiliar with Composer.
+1. `composer require --dev "radsectors/sqlshim:>0"`
+2. Include autoloader.
+```php
+require 'vendor/autoload.php';
+```
+
+## Manual
+1. Download the latest [release](https://github.com/radsectors/sqlshim/releases).
+2. Extract ```src/sqlshim.php``` and ```src/globals.php```.
+3. Include it.
+```php
+require 'src/sqlshim.php';
+```
