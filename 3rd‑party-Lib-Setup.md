@@ -17,9 +17,9 @@ Yum:      ```yum install unixodbc```<br>
 
 ```ini
 [ODBC Drivers]
-SqlShimFreeTDS = Installed
+SqlShim = Installed
 
-[SqlShimFreeTDS]
+[SqlShim]
 Driver = /path/to/libtdsodbc.so
 ```
 
