@@ -10,6 +10,7 @@ SqlShim::init([
 ```
 
 List of parameters:
+
 |   parameter name   |   default value   |   description                                                                       |   |
 |--------------------|:-----------------:|-------------------------------------------------------------------------------------|---|
 | driver             | SqlShim           | Specify a custom driver definition for whatever reason.                             |   |
