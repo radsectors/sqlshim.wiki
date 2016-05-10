@@ -10,8 +10,8 @@ SqlShim::init([
 ```
 
 List of parameters:
-| **parameter name** | **default value** | **description**                                                                     |   |
-|--------------------|-------------------|-------------------------------------------------------------------------------------|---|
+|   parameter name   |   default value   |   description                                                                       |   |
+|--------------------|:-----------------:|-------------------------------------------------------------------------------------|---|
 | driver             | SqlShim           | Specify a custom driver definition for whatever reason.                             |   |
 | tds_version        | 7.4               | Specify FreeTDS version to use for connection.                                      |   |
 | autotype_fields    | false             | **EXPERIMENTAL** Automatically convert numerics to integers, dates to dates, etc... |   |
