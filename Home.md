@@ -7,6 +7,8 @@ Welcome to the sqlshim wiki!
 
 [Connection Setup Instructions](https://github.com/radsectors/sqlshim/wiki/Connection-Setup)
 
+[Usage Instructions](https://github.com/radsectors/sqlshim/wiki/Usage-Instructions)
+
 **OS X Users:** *Extensive* notes from [@preflight](https://github.com/preflight)'s OS X setup adventures can be found [here](https://github.com/radsectors/sqlshim/wiki/OS-X-Stack-Configuration).
 
 ## Other useful wiki articles
