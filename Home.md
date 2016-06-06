@@ -3,7 +3,7 @@ Welcome to the sqlshim wiki!
 ## Setup
 [sqlshim Installation Instructions](https://github.com/radsectors/sqlshim/wiki/sqlshim-Installation)
 
-[3rd-party Lib Setup Instructions](https://github.com/radsectors/sqlshim/wiki/3rd-party-Lib-Setup)
+[3rd-party Lib Setup Instructions](https://github.com/radsectors/sqlshim/wiki/3rd%E2%80%91party-Lib-Setup)
 
 [Connection Setup Instructions](https://github.com/radsectors/sqlshim/wiki/Connection-Setup)
 
