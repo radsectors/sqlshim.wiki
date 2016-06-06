@@ -1,5 +1,5 @@
 ### Install FreeTDS
-Aptitude: ```apt-get isntall freetds-common```<br>
+Aptitude: ```apt-get install freetds-common```<br>
 Yum:      ```yum install freetds```<br>
 
 ### Install PDO for PHP
