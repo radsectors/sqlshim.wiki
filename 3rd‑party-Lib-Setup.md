@@ -7,6 +7,7 @@ Aptitude: ```apt-get install php5-sybase```<br>
 Yum:      ```yum install php-mssql```<br>
 
 
+<br><br><br>
 ...and you're done. Unless you're odbc instead of the default dblib/sybase/mssql drivers, then you need to take a few more steps:
 ### Install ODBC
 Aptitude: ```apt-get install unixodbc```<br>
