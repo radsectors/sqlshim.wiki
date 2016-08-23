@@ -4,8 +4,10 @@ Yum:      ```yum install freetds```<br>
 
 ### Install PDO for PHP
 Aptitude: ```apt-get install php5-sybase```<br>
-Yum:      ```yum install php-pdo```<br>
+Yum:      ```yum install php-mssql```<br>
 
+
+...and you're done. Unless you're odbc instead of the default dblib/sybase/mssql drivers, then you need to take a few more steps:
 ### Install ODBC
 Aptitude: ```apt-get install unixodbc```<br>
 Yum:      ```yum install unixodbc```<br>
@@ -17,9 +19,9 @@ Yum:      ```yum install unixodbc```<br>
 
 ```ini
 [ODBC Drivers]
-SqlShim = Installed
+sqlshim = Installed
 
-[SqlShim]
+[sqlshim]
 Driver = /path/to/libtdsodbc.so
 ```
 
