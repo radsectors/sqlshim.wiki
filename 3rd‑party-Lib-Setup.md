@@ -8,7 +8,7 @@ Yum:      ```yum install php-mssql```<br>
 
 
 <br><br><br>
-...and you're done. Unless you're odbc instead of the default dblib/sybase/mssql drivers, then you need to take a few more steps:
+...and you're done. Unless you're using **odbc** instead of the default **dblib/sybase/mssql** drivers, then you'll need to take a few more steps:
 ### Install ODBC
 Aptitude: ```apt-get install unixodbc```<br>
 Yum:      ```yum install unixodbc```<br>
@@ -26,4 +26,4 @@ sqlshim = Installed
 Driver = /path/to/libtdsodbc.so
 ```
 
-See also: [DSN-less configuration](http://www.freetds.org/userguide/dsnless.htm)
+See also: [ODBC DSN-less configuration](http://www.freetds.org/userguide/dsnless.htm)
