@@ -5,7 +5,7 @@ Yum: `yum install php-mssql`<br>
 Your package manager should also install FreeTDS, Sybase libs, and any other required libraries you don't yet have.
 
 <br><br>
-...and you're done. Unless you're using **odbc** instead of the default **dblib/sybase/mssql** drivers, then you'll need to take a few more steps:
+...and you're done. Unless you're using **odbc** instead of the default **dblib/sybase** drivers, then you'll need to take a few more steps:
 ### Install ODBC
 Apt: `apt-get install unixodbc`<br>
 Yum: `yum install unixodbc`<br>
