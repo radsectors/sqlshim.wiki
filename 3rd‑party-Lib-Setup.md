@@ -1,5 +1,5 @@
 ### Install PHP Extension and dependencies
-Apt: `apt-get install php5-sybase`<br>
+Apt: `apt-get install php*-sybase`<br>
 Yum: `yum install php-mssql`<br>
 
 Your package manager should also install FreeTDS, Sybase libs, and any other required libraries you don't yet have.
