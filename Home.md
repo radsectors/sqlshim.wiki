@@ -9,14 +9,14 @@ Welcome to the sqlshim wiki!
 
 [Usage](https://github.com/radsectors/sqlshim/wiki/Usage)
 
-## Other useful wiki articles
-
-[sqlshim Initialization Parameters](https://github.com/radsectors/sqlshim/wiki/sqlshim-Initialization-Parameters)
-
-[Unit Testing sqlshim](https://github.com/radsectors/sqlshim/wiki/Unit-Testing)
-
 ## Support
 
 [Issue Tracker](https://github.com/radsectors/sqlshim/issues)
 
 [Rad Sectors Discord Server](https://discord.gg/B3RGwvt)
+
+## Other useful info
+
+[sqlshim Initialization Parameters](https://github.com/radsectors/sqlshim/wiki/sqlshim-Initialization-Parameters)
+
+[Unit Testing sqlshim](https://github.com/radsectors/sqlshim/wiki/Unit-Testing)
