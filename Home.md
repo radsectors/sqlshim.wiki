@@ -13,7 +13,7 @@ Welcome to the sqlshim wiki!
 
 [Issue Tracker](https://github.com/radsectors/sqlshim/issues)
 
-[Rad Sectors Discord Server](https://discord.gg/B3RGwvt)
+[Rad Sectors Discord Server](https://discord.gg/S9zbe8m)
 
 ## Other useful info
 
