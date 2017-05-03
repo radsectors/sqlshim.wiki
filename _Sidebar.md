@@ -1,2 +1,1 @@
-❤ sqlshim?<br>
-Consider [💸](http://paypal.me/radsectors)
+❤ sqlshim? [💸 PayPal](http://paypal.me/radsectors)
