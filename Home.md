@@ -11,8 +11,6 @@ Welcome to the sqlshim wiki!
 
 
 ## Support
-"Stop it. Get some help."
-
 Think you've found a bug? Submit an issue on the [Issue Tracker](https://github.com/radsectors/sqlshim/issues).
 
 Just have a quick question? Hop onto our [Discord](https://discord.gg/S9zbe8m) or [Slack](https://radsectors.slack.com/messages/C0C7U0QN9/) channels.
