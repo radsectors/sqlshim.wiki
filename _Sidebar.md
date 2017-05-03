@@ -1,5 +1,4 @@
 ❤ sqlshim?<br>
-Consider 💸 thru [PayPal][paypal]
+Consider 💸
 
-
-[paypal]: http://paypal.me/radsectors "PayPal Me"
+> [PayPal](http://paypal.me/radsectors)
