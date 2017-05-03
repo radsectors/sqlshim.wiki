@@ -1,8 +1,11 @@
-## Install with Composer
+## Install with [Composer](https://getcomposer.org/) (recommended)
 See [getcomposer.org](https://getcomposer.org/doc/00-intro.md) if you are unfamiliar with Composer.
 
-1. `composer require "radsectors/sqlshim:dev-master"`
-2. Include autoloader.
+1. Require sqlshim
+```bash
+composer require "radsectors/sqlshim:dev-master"
+```
+2. Include autoloader
 ```php
 require 'vendor/autoload.php';
 ```
