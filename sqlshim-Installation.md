@@ -9,6 +9,7 @@ composer require "radsectors/sqlshim:dev-master"
 ```php
 require 'vendor/autoload.php';
 ```
+3. Install [#rd-party libs](https://github.com/radsectors/sqlshim/wiki/3rd%E2%80%91party-Lib-Setup)
 
 ## Manual Installation
 1. Download the latest [release](https://github.com/radsectors/sqlshim/releases).
@@ -17,3 +18,4 @@ require 'vendor/autoload.php';
 ```php
 require 'src/sqlshim.php';
 ```
+4. Install [#rd-party libs](https://github.com/radsectors/sqlshim/wiki/3rd%E2%80%91party-Lib-Setup)
