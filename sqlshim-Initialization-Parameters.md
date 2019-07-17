@@ -16,5 +16,3 @@ List of parameters:
 | driver             | SqlShim           | Specify a custom driver definition for whatever reason. |
 | tds_version        | 7.4               | Specify [FreeTDS version](http://www.freetds.org/userguide/choosingtdsprotocol.htm) to use for connection.          |
 | autotype_fields    | false             | **EXPERIMENTAL** Automatically convert numerics to integers, dates to dates, etc... |
-| odbcini*           | N/A               | **NOT YET SUPPORTED** Specify path to odbc.ini          |
-| odbcinstini*       | N/A               | **NOT YET SUPPORTED** Specify path to odbcinst.ini      |
