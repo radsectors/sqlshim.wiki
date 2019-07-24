@@ -9,7 +9,6 @@ composer require "radsectors/sqlshim:dev-master"
 ```php
 require 'vendor/autoload.php';
 ```
-3. Install [3rd-party libs](https://github.com/radsectors/sqlshim/wiki/3rd%E2%80%91party-Lib-Setup)
 
 ## Manual Installation
 1. Download the latest [release](https://github.com/radsectors/sqlshim/releases).
@@ -18,4 +17,10 @@ require 'vendor/autoload.php';
 ```php
 require 'src/sqlshim.php';
 ```
-4. Install [3rd-party libs](https://github.com/radsectors/sqlshim/wiki/3rd%E2%80%91party-Lib-Setup)
+
+### Install Sybase PHP Extension and dependencies
+Debian-based: `sudo apt-get install php-sybase`<br>
+Red Hat-based: `sudo yum install php-mssql`<br>
+Windows (lol): [see Sybase documentation...](http://infocenter.sybase.com/help/index.jsp?topic=/com.sybase.help.sqlanywhere.12.0.1/dbprogramming/php-windows-install.html)
+
+Your package manager should also install FreeTDS, Sybase, and any other required libraries you don't have yet.
