@@ -1,7 +1,7 @@
 Welcome to the sqlshim wiki!
 
 ## Documentation
-[sqlshim Installation](https://github.com/radsectors/sqlshim/wiki/sqlshim-Installation)
+[Installation](https://github.com/radsectors/sqlshim/wiki/Installation)
 
 [Usage](https://github.com/radsectors/sqlshim/wiki/Usage)
 
